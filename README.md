@@ -80,3 +80,4 @@ http://localhost:3000
 
 **Myadam Vedasri**
 BTech Artificial Intelligence & Machine Learning Student
+Built by Myadam Vedasri
