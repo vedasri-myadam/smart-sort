@@ -1,5 +1,7 @@
 # Smart Sort ♻️
+## Live Demo
 
+https://smart-sort-fjhftnpyg-vedasrimyadam-7154s-projects.vercel.app/
 Smart Sort is an AI-powered waste classification web application designed to help identify and sort waste materials efficiently for recycling and sustainability.
 
 ## 🌍 Project Goal
